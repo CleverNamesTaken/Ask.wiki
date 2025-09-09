@@ -17,7 +17,7 @@ go build -o ~/.local/bin/ask
 ask create conf
 ```
 
-To for solo play, just use the sqlite database.  If you are collaborating with a team, you can use the mysql configuration after setting up your mysql database:
+For solo play, just use the sqlite database.  If you are collaborating with a team, you can use the mysql configuration after setting up your mysql database:
 
 ```
 sudo apt install mariadb-server -y
